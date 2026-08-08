@@ -1,0 +1,23 @@
+# Category = keyword, keyword, keyword
+#
+# Matching is case insensitive and checks whether the keyword appears anywhere
+# inside the transaction description. The first category that matches wins, so
+# keep the specific rules above the broad ones.
+#
+# Keywords must be at least 4 characters. Shorter ones match half the file by
+# accident.
+
+Salary          = salary, payroll, sal cr
+Rent            = rent paid, landlord, house rent
+Investments     = zerodha, groww, mutual fund, coin sip, nps contribution
+Utilities       = electricity, tneb, bescom, water bill, gas bill, fibernet, airtel, jio recharge, broadband
+Subscriptions   = netflix, spotify, prime video, youtube premium, google one, icloud, hotstar
+Groceries       = bigbasket, dmart, blinkit, zepto, instamart, reliance fresh, more supermarket, nature basket
+Food and Dining = swiggy, zomato, dominos, restaurant, starbucks, bakery, biryani, cafe coffee, hotel saravana
+Transport       = uber, ola cabs, rapido, irctc, namma metro, redbus, metro rail
+Fuel            = indian oil, iocl, hpcl, bharat petroleum, petrol pump, fuel station
+Shopping        = amazon, flipkart, myntra, ajio, decathlon, croma, nykaa, lifestyle
+Health          = apollo, pharmeasy, practo, hospital, clinic, medical store, tata 1mg
+Cash            = cash wdl, cash withdrawal, atm wdl
+Fees and Charges = service charge, annual fee, late payment, sms alert, gst on
+Transfers       = transfer to, imps to, self transfer
